@@ -10,3 +10,13 @@ function getRandomQuote() {
 }
 
 export { quotes, getRandomQuote };
+
+
+{
+    text: "El éxito no es la clave de la felicidad. La felicidad es la clave del éxito.",
+    author: "Albert Schweitzer"
+},
+{
+    text: "Tu tiempo es limitado, no lo desperdicies viviendo la vida de otra persona.",
+    author: "Steve Jobs"
+}
